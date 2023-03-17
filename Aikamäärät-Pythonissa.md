@@ -33,3 +33,5 @@ def datediff(d1, d2):
 ero = datediff('2023-03-17', '2023-01-20')
 print(ero)
 ```
+
+Päivämäärien muotoilussa ja käsittelyssä käytettävät muotoilumerkit [löytyvät täältä.](https://www.w3schools.com/python/python_datetime.asp)
