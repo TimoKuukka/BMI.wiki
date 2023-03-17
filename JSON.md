@@ -11,3 +11,11 @@ jumppari = {'nimi': 'Erkki', 'Pituus': 171, 'Paino': 75.5}
 json_jumppari = json.dumps(jumppari)
 print(json_jumppari)
 ```
+
+JSON-muotoon muuttaminen on perusteltua silloin, kun tiedot halutaan tallentaa tiedostoon. Tiedostoksi tallennettaessa käytetään metodia `json.dump(data, file)`, jossa toisena parametrina on tiedosto, johon JSON-objekti (data) halutaan tallentaa. Tiedosto on valmisteltava ennen tallennusta kirjoittamista varten. Kirjoittamisen jälkeen tiedosto on muistettava sulkea, jotta sitä voidaan myöhemmin lukea uudelleen. Seuraavassa taulukossa on tiedoston käsittelyyn liittyvät tärkeimmät komennot:
+
+komento tai parametri | tarkoitus |
+|---|---|
+`open(file, mode)` | Avaa nimetyn tiedoston (file) haluttuun tilaan (mode)|
+`file.close()` | Sulkee tiedoston file |
+`'r'` | Lukumoodi: tiedostoa voi vain lukea, mutta ei muokata |
