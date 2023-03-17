@@ -20,3 +20,16 @@ print(date)
 just_now = datetime.datetime.now()
 print(just_now)
 ```
+
+## Kahden päivämäärän ero päivinä
+
+```python
+# Funktio, joka laskee päivämäärien eron päivinä
+def datediff(d1, d2):
+    d1 = datetime.datetime.strptime(d1, "%Y-%m-%d")
+    d2 = datetime.datetime.strptime(d2, "%Y-%m-%d")
+    return abs((d2 - d1).days)
+
+ero = datediff('2023-03-17', '2023-01-20')
+print(ero)
+```
