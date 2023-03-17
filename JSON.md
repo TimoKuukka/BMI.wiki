@@ -93,3 +93,20 @@ with open ('kuntoilijat.json', 'r') as file_to_use:
     last_data = read_data.pop() # Poimitaan pinon viimeinen alkio
     print(last_data)
 ```
+
+>:bulb: Jos haluaa tehdä JSON-objektilistasta helposti luettavan, voi lisätä sarkauksen dump-komentoon:
+`json.dump(jumppari_lista, file_to_use, indent=4)`, jolloin saadaan 4 välilyönnin mittainen sisennys.
+```JSON
+[
+    {
+        "nimi": "Erkki",
+        "Pituus": 171,
+        "Paino": 75.5
+    },
+    {
+        "nimi": "Matti",
+        "Pituus": 180,
+        "Paino": 80.5
+    }
+]
+```
