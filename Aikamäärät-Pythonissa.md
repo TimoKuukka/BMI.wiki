@@ -34,4 +34,29 @@ ero = datediff('2023-03-17', '2023-01-20')
 print(ero)
 ```
 
+## Kahden kellonajan välinen ero
+```python
+# Funktio, joka laskee kahden kellonajan välisen eron tunteina
+def timediff(t1, t2):
+    """Calculates the difference between two dates in days
+
+    Args:
+        t1 (str): time value in format hh:mm:ss
+        t2 (str): time value in format hh:mm:ss
+
+    Returns:
+        float: time difference in hours
+    """
+    
+    t1 = datetime.datetime.strptime(t1, "%H:%M:%S")
+    t2 = datetime.datetime.strptime(t2, "%H:%M:%S")
+    seconds = abs((t2 - t1).seconds)
+    hours = seconds / 3600
+    return hours
+
+kesto = timediff('10:00:00', '14:30:00')
+print(kesto)
+```
+
+
 Päivämäärien muotoilussa ja käsittelyssä käytettävät muotoilumerkit [löytyvät täältä.](https://www.w3schools.com/python/python_datetime.asp)
