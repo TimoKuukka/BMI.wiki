@@ -37,17 +37,7 @@ print(ero)
 ## Kahden kellonajan välinen ero
 ```python
 # Funktio, joka laskee kahden kellonajan välisen eron tunteina
-def timediff(t1, t2):
-    """Calculates the difference between two dates in days
-
-    Args:
-        t1 (str): time value in format hh:mm:ss
-        t2 (str): time value in format hh:mm:ss
-
-    Returns:
-        float: time difference in hours
-    """
-    
+def timediff(t1, t2):    
     t1 = datetime.datetime.strptime(t1, "%H:%M:%S")
     t2 = datetime.datetime.strptime(t2, "%H:%M:%S")
     seconds = abs((t2 - t1).seconds)
