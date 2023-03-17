@@ -24,3 +24,34 @@ Komento tai parametri | Tarkoitus
 `'x'` | Luontitila(create): luo uuden tiedoston, antaa virheen, jos ennestään olemassa
 
 Edellisiin moodeihin voidaan vielä yhdistää `t` tekstimuoto tai `b` -binäärimuoto. Tekstimuotoon oletus.
+
+## Uuden tiedoston luominen
+Perinteistä tapaa noudattaen uusi tiedosto voidaan luoda seuraavasti:
+
+```python
+# Luodaan tiedosto
+file_to_use = open('kuntoilijat.json', 'x')
+file_to_use.close() # Suljetaan tiedosto operaation jälkeen
+```
+## Sanakirjan tallennus JSON-tiedostoksi
+
+Perinteisellä tavalla toteutettu tallennus näyttää seuraavalta:
+
+```python
+# Kirjoitetaan tiedostoon JSON-objekti
+file_to_use = open('kuntoilijat.json', 'w')
+json.dump(jumppari, file_to_use) # Muutetaan sanakirja JSON-muotoon ja tallennetaan se
+file_to_use.close() # Suljetaan tiedosto
+```
+
+## JSON-tiedoston lukeminen takaisin sanakirjaksi
+
+Perinteisellä tavalla toteutettuna lukuoperaatio on seuraava:
+
+```python
+# Luetaan JSON-objekti tiedostosta
+file_to_use = open('kuntoilijat.json', 'r')
+data = json.load(file_to_use) # Luodaan ja muunnetaan alkuperäiseen muotoon
+file_to_use.close() # Suljetaan tiedosto
+print(data)
+```
