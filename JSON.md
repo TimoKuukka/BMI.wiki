@@ -20,4 +20,7 @@ Komento tai parametri | Tarkoitus
 `file.close()` | Sulkee tiedoston file
 `'r'` | Lukutila (moodi = read) : tiedostoa voi vain lukea, mutta ei muokata
 `'w'` | Kirjoitustila (write): tiedosto ylikirjoitetaan, vanhat tiedot häviävät
-`'a'` | Lisäystila (append) : tallennus tapahtuu tiedoston loppuun, vanhat tiedot säilyvät 
+`'a'` | Lisäystila (append) : tallennus tapahtuu tiedoston loppuun, vanhat tiedot säilyvät
+`'x'` | Luontitila(create): luo uuden tiedoston, antaa virheen, jos ennestään olemassa
+
+Edellisiin moodeihin voidaan vielä yhdistää `t` tekstimuoto tai `b` -binäärimuoto. Tekstimuotoon oletus.
